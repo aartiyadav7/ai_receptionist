@@ -1,0 +1,6 @@
+opencv-python>=4.9
+numpy
+pyttsx3
+sounddevice
+faster-whisper
+anthropic        # optional, only if USE_LLM = True

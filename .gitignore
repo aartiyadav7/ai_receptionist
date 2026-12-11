@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+data/
+.env
+.env.*
+*.log
+*.wav
+
+.vscode/
+.idea/
